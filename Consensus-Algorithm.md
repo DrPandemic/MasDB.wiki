@@ -9,8 +9,10 @@ We'll look at
 - https://github.com/andrewjstone/rafter
 - https://github.com/dreyk/zraft_lib
 - https://github.com/my-flow/raftex
+
 ### Paxos
 - https://github.com/basho/riak_ensemble
+
 ### ZAB
 - https://github.com/jtuple/riak_zab
 
