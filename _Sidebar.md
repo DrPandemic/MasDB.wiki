@@ -4,7 +4,7 @@
 **Cassandra**
 - [[Cassandra]]
 - [[Gossip and Cassandra]]
-- [[Cassandra's data distribution and replication]]
+- [[Data distribution and replication]]
 
 **Other DBs**
 - [[Cockroach]]
