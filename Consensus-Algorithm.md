@@ -4,7 +4,7 @@ We'll look at
 - [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science))
 - [Zookeeper Atomic Broadcast](https://zookeeper.apache.org/doc/r3.4.1/zookeeperInternals.html)
 
-## Erlang/Elixir implementation
+## Erlang/Elixir implementations
 ### Raft
 - https://github.com/andrewjstone/rafter
 - https://github.com/dreyk/zraft_lib
