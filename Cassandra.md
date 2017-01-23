@@ -30,18 +30,6 @@ cluster.
 - Clients approach any of the nodes for their read-write operations. That node (coordinator) plays a proxy between the
 client and the nodes holding the data.
 
-## Data replication
-If it is detected that some of the nodes responded with an out-of-date value, Cassandra will return the most recent 
-value to the client.
-After returning the most recent value, Cassandra performs a read repair in the background to update the stale values.
-
-### Hash
-The data is distributed according to a hash based on the primary key. Consistent hashing allows distribution of data 
-across a cluster to minimize reorganization when nodes are added or removed. Consistent hashing partitions data based on
-the partition key. 
-
-[Further reading](https://blog.imaginea.com/consistent-hashing-in-cassandra/)
-
 ## Protocol
 Cassandra uses the [Gossip Protocol](https://en.wikipedia.org/wiki/Gossip_protocol) in the background to allow the nodes
 to communicate with each other and detect any faulty nodes in the cluster.
