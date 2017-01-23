@@ -116,6 +116,13 @@ family at any time.
 |Column represents the attributes of a relation.	|Column is a unit of storage in Cassandra.|
 |RDBMS supports the concepts of foreign keys, joins.	|Relationships are represented using collections.|
 
+## [Data modeling concepts](http://docs.datastax.com/en/cql/3.3/cql/ddl/dataModelingApproach.html)
+Data modeling in Cassandra uses a query-driven approach, in which specific queries are the key to organizing the data. Queries are the result of selecting data from a table; schema is the definition of how data in the table is arranged. Cassandra's database design is based on the requirement for fast reads and writes, so the better the schema design, the faster data is written and retrieved.
+
+In contrast, relational databases normalize data based on the tables and relationships designed, and then writes the queries that will be made. Data modeling in relational databases is table-driven, and any relationships between tables are expressed as table joins in queries.
+
+Data in Cassandra is often arranged as one query per table, and data is repeated among many tables, a process known as **denormalization**.
+
 ## Sources
 - https://www.tutorialspoint.com/cassandra/
 - http://www.allthingsdistributed.com/2012/01/amazon-dynamodb.html
@@ -124,3 +131,4 @@ family at any time.
 - http://www.datastax.com/dev/blog/basic-rules-of-cassandra-data-modeling
 - http://docs.datastax.com/en/cassandra/2.1/cassandra/architecture/architectureDataDistributeHashing_c.html
 - https://blog.imaginea.com/consistent-hashing-in-cassandra/
+- http://docs.datastax.com/en/cql/3.3/cql/ddl/dataModelingApproach.html
