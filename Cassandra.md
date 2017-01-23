@@ -121,7 +121,11 @@ Data modeling in Cassandra uses a query-driven approach, in which specific queri
 
 In contrast, relational databases normalize data based on the tables and relationships designed, and then writes the queries that will be made. Data modeling in relational databases is table-driven, and any relationships between tables are expressed as table joins in queries.
 
+### Denormalization
+
 Data in Cassandra is often arranged as one query per table, and data is repeated among many tables, a process known as **denormalization**.
+
+Application-side joins can be a performance killer. In general, you should analyze your queries that require joins and consider pre-computing and storing the join results in an additional table.
 
 ## Sources
 - https://www.tutorialspoint.com/cassandra/
