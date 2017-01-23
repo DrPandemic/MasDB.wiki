@@ -43,9 +43,15 @@ According to the author, Murmur is
 
 [Erlang wrapper](https://github.com/thekvs/erlang-murmurhash)
 
+## [Replication](http://docs.datastax.com/en/archived/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
+Two replication strategies are available:
+- SimpleStrategy: Use for a single data center only. If you ever intend more than one data center, use the NetworkTopologyStrategy.
+- NetworkTopologyStrategy: Highly recommended for most deployments because it is much easier to expand to multiple data centers when required by future expansion.
+
 ## Sources
 - http://docs.datastax.com/en/archived/cassandra/2.0/cassandra/architecture/architectureDataDistributeAbout_c.html
 - https://www.tutorialspoint.com/cassandra/
 - http://docs.datastax.com/en/archived/cassandra/2.0/cassandra/architecture/architectureDataDistributeHashing_c.html
 - http://docs.datastax.com/en/archived/cassandra/2.0/cassandra/architecture/architecturePartitionerAbout_c.html
 - https://sites.google.com/site/murmurhash/
+- http://docs.datastax.com/en/archived/cassandra/2.0/cassandra/architecture/architectureDataDistributeReplication_c.html)
