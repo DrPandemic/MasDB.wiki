@@ -13,4 +13,5 @@
 
 **Algorithms**
 - [[Consensus Algorithms]]
+- [[Raft]]
 - [[Gossip]]
