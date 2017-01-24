@@ -1,4 +1,4 @@
-## Gossip and Cassandra research
+## Gossip and Cassandra
 The gossip process runs every second and exchanges state messages with up to three other nodes in the cluster. The nodes exchange information about themselves and about the other nodes that they have gossiped about. A gossip message has a version associated with it, so that during a gossip exchange, older information is overwritten with the most current state for a particular node.
 
 ### Failure detection and recovery
