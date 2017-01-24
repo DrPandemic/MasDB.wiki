@@ -1,4 +1,4 @@
-# [Cassandra](http://cassandra.apache.org/) research
+# [Cassandra](http://cassandra.apache.org/)
 
 ## Influences
 Its distribution design is based on Amazon’s Dynamo and its data model on Google’s Bigtable.
@@ -63,17 +63,12 @@ automatically partitioned and replicated throughout the cluster. Cassandra perio
 discarding unnecessary data.
 
 ## Read Operations
-During read operations, Cassandra gets values from the mem-table and checks the bloom filter to find the appropriate 
-SSTable that holds the required data.
+During read operations, Cassandra gets values from the mem-table and checks the bloom filter to find the appropriate SSTable that holds the required data.
 
 ## Write is cheap
-Writes in Cassandra aren’t free, but they’re awfully cheap. Cassandra is optimized for high write throughput, and almost
-all writes are equally efficient [1]. If you can perform extra writes to improve the efficiency of your read queries, 
-it’s almost always a good tradeoff. Reads tend to be more expensive and are much more difficult to tune.
+Writes in Cassandra aren’t free, but they’re awfully cheap. Cassandra is optimized for high write throughput, and almost all writes are equally efficient. If you can perform extra writes to improve the efficiency of your read queries, it’s almost always a good tradeoff. Reads tend to be more expensive and are much more difficult to tune.
 
-Denormalization and duplication of data is a fact of life with Cassandra. Don’t be afraid of it. Disk space is generally
-the cheapest resource (compared to CPU, memory, disk IOPs, or network), and Cassandra is architected around that fact.
-In order to get the most efficient reads, you often need to duplicate data.
+Denormalization and duplication of data is a fact of life with Cassandra. Don’t be afraid of it. Disk space is generally the cheapest resource (compared to CPU, memory, disk IOPs, or network), and Cassandra is architected around that fact. In order to get the most efficient reads, you often need to duplicate data.
 
 ## Failure
 For failure handling, every node contains a replica, and in case of a failure, the replica takes charge.
