@@ -1,4 +1,4 @@
-# [Gossip Protocol](https://en.wikipedia.org/wiki/Gossip_protocol) research
+# [Gossip Protocol](https://en.wikipedia.org/wiki/Gossip_protocol)
 
 The term epidemic protocol is sometimes used as a synonym for a gossip protocol, because gossip spreads information in a manner similar to the spread of a virus in a biological community.
 
