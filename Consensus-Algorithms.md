@@ -1,4 +1,4 @@
-# Consensus Algorithm research
+# Consensus Algorithm
 We'll look at
 - [Raft](https://raft.github.io/)
 - [Paxos](https://en.wikipedia.org/wiki/Paxos_(computer_science))
