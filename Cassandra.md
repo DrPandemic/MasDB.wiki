@@ -30,6 +30,11 @@ cluster.
 - Clients approach any of the nodes for their read-write operations. That node (coordinator) plays a proxy between the
 client and the nodes holding the data.
 
+## [CAP](https://en.wikipedia.org/wiki/CAP_theorem)
+According to the CAP theorem, Cassandra would be AP. Consistency is not a primary objective.
+
+[Source](http://www.slideshare.net/DataStax/replication-and-consistency-in-cassandra-what-does-it-all-mean-christopher-bradford-datastax-c-summit-2016)
+
 ## Protocol
 Cassandra uses the [Gossip Protocol](https://en.wikipedia.org/wiki/Gossip_protocol) in the background to allow the nodes
 to communicate with each other and detect any faulty nodes in the cluster.
@@ -131,3 +136,5 @@ Application-side joins can be a performance killer. In general, you should analy
 - http://docs.datastax.com/en/cassandra/2.1/cassandra/architecture/architectureDataDistributeHashing_c.html
 - https://blog.imaginea.com/consistent-hashing-in-cassandra/
 - http://docs.datastax.com/en/cql/3.3/cql/ddl/dataModelingApproach.html
+- https://en.wikipedia.org/wiki/CAP_theorem
+- http://www.slideshare.net/DataStax/replication-and-consistency-in-cassandra-what-does-it-all-mean-christopher-bradford-datastax-c-summit-2016
