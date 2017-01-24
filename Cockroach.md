@@ -1,4 +1,4 @@
-# [Cockroach](https://github.com/cockroachdb/cockroach/blob/master/docs/design.md) research
+# [Cockroach](https://github.com/cockroachdb/cockroach/blob/master/docs/design.md)
 
 ## Influences
 
