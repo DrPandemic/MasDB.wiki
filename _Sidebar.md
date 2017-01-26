@@ -14,6 +14,7 @@
 **Algorithms**
 - [[Consensus Algorithms]]
 - [[Raft]]
+- [[ZooKeeper]]
 - [[Gossip]]
 
 **Misc**
