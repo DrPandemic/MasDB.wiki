@@ -35,6 +35,8 @@ According to the CAP theorem, Cassandra would be AP. Consistency is not a primar
 
 [Source](http://www.slideshare.net/DataStax/replication-and-consistency-in-cassandra-what-does-it-all-mean-christopher-bradford-datastax-c-summit-2016)
 
+[[CAP Theorem]]
+
 ## Protocol
 Cassandra uses the [Gossip Protocol](https://en.wikipedia.org/wiki/Gossip_protocol) in the background to allow the nodes
 to communicate with each other and detect any faulty nodes in the cluster.
