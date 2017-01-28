@@ -26,7 +26,7 @@ When choosing availability over consistency, the system will always process the 
 ## [PACELC](https://en.wikipedia.org/wiki/PACELC_theorem)
 PACELC is an extension of the CAP theorem. It states that when the system is working normally, you also have to decide if the system will have low (l)antency or (c)onsistency.
 
-"However, there are some interesting counterexamples where the C’s of PACELC are not correlated. One such example is PNUTS, which is PC/EL in PACELC. In normal operation they give up consistency for latency; however, upon a partition they don’t give up any additional consistency (rather they give up availability)." [5]
+`However, there are some interesting counterexamples where the C’s of PACELC are not correlated. One such example is PNUTS, which is PC/EL in PACELC. In normal operation they give up consistency for latency; however, upon a partition they don’t give up any additional consistency (rather they give up availability).` [5]
 
 ## Sources
 1. https://en.wikipedia.org/wiki/CAP_theorem
