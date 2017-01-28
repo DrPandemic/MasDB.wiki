@@ -16,6 +16,7 @@
 - [[Raft]]
 - [[ZooKeeper]]
 - [[Gossip]]
+- [[Sloppy Quorum]]
 
 **Misc**
 - [[CAP Theorem]]
