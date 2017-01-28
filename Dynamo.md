@@ -14,6 +14,26 @@ tables (DHTs).`
 ```
 [1]
 
+## Amazon's Dynamo
+### Sacrifice
+`[Amazon's Dynamo is] a highly available key-value storage system that some of Amazon’s core services use to provide an
+“always-on” experience. To achieve this level of availability, Dynamo sacrifices consistency under certain 
+failure scenarios.`[2]
+
+### Adding nodes
+`Storage nodes can be added and removed from Dynamo without requiring any manual partitioning or redistribution.`[2]
+
+### Write available
+`An important design consideration is to decide when to perform
+the process of resolving update conflicts, i.e., whether conflicts
+should be resolved during reads or writes. Many traditional data
+stores execute conflict resolution during writes and keep the read
+complexity simple. In such systems, writes may be rejected if
+the data store cannot reach all (or a majority of) the replicas at a
+given time. On the other hand, Dynamo targets the design space
+of an “always writeable” data store (i.e., a data store that is highly
+available for writes).` [2]
+
 ## Sources
 1. https://en.wikipedia.org/wiki/Dynamo_(storage_system)
 2. http://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf
