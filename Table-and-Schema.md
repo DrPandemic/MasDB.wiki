@@ -13,6 +13,7 @@ All the inserted data should be tested against the schema before insertion.
 Initially, MasDB will only offer simple Elixir's types.
 - [elixir's binary](https://hexdocs.pm/elixir/Kernel.html#is_binary/1)
 - [elixir's bitstring](https://hexdocs.pm/elixir/Kernel.html#is_bitstring/1)
+- [elixir's string](https://hexdocs.pm/elixir/String.html#valid?/1)
 - boolean
 - float
 - int
